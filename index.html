@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050912">
+  <meta name="description" content="ELAY 2026 - архив победителей, номинации и итоги премии.">
+  <title>ELAY 2026 - победители</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="is-loading">
+  <div class="loader" id="site-loader" role="status" aria-live="polite" aria-label="Загрузка ELAY 2026">
+    <div class="loader-core">
+      <div class="loader-orbit orbit-one"></div>
+      <div class="loader-orbit orbit-two"></div>
+      <div class="loader-orbit orbit-three"></div>
+      <img src="favicon.png" alt="ELAY" class="loader-logo"/>
+    </div>
+    <div class="loader-bottom">
+      <span>ПОДГОТОВКА ЦИФРОВОЙ СЦЕНЫ</span>
+      <strong id="loader-percent">00%</strong>
+      <div class="loader-track"><i id="loader-progress"></i></div>
+    </div>
+    <div class="loader-corner">ENTERTAINMENT LEGENDS AWARDS OF THE YEAR</div>
+  </div>
+
+  <div class="site-shell" id="site-shell" aria-hidden="true">
+    <div class="ambient ambient-a" aria-hidden="true"></div>
+    <div class="ambient ambient-b" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="ELAY 2026 - наверх">
+        <img src="favicon.png" alt="ELAY" class="brand-logo"/>
+        <span class="brand-name">ELAY</span>
+        <span class="brand-year">2026</span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+        <a href="#royals">KING & QUEEN</a>
+        <a href="#featured">НОМИНАЦИИ</a>
+        <a href="#sponsors">ПАРТНЁРЫ</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="header-cta" href="#royals">СМОТРЕТЬ ИТОГИ <span>↗</span></a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+    </header>
+
+    <main id="top">
+      <section class="hero section-wrap">
+        <div class="hero-left reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> ENTERTAINMENT LEGENDS AWARDS OF THE YEAR</p>
+          <h1>ELAY <span>2026</span></h1>
+          <p class="hero-title-line">НОВАЯ ГЛАВА <i>ИНТЕРНЕТ-КУЛЬТУРЫ</i></p>
+          <p class="hero-description">Ночь, в которой имена становятся легендами. Победители, главные номинации и моменты ELAY 2026 - в одном месте.</p>
+          <div class="hero-buttons">
+            <a class="button-primary" href="#royals">ОТКРЫТЬ ПОБЕДИТЕЛЕЙ <span>↗</span></a>
+            <span class="hero-date"><b>16 ДЕКАБРЯ 2026</b><small>ЦЕРЕМОНИЯ ЗАВЕРШЕНА</small></span>
+          </div>
+          <div class="hero-caption"><span>01 / 16</span><span>THE WINNERS ARCHIVE</span><span>RUSSIA · 2026</span></div>
+        </div>
+        <div class="hero-art reveal" aria-label="Декоративная заглушка главного визуала ELAY">
+          <div class="hero-art-halo"></div>
+          <div class="hero-art-ring ring-a"></div>
+          <div class="hero-art-ring ring-b"></div>
+          <div class="hero-crystal crystal-a"></div>
+          <div class="hero-crystal crystal-b"></div>
+          <div class="hero-crystal crystal-c"></div>
+          <div class="hero-art-center"><span>ELAY</span><small>AWARDS · 2026</small></div>
+          <div class="hero-art-label"><span>I LOVE SON_N_N</span><span>01 - 26</span></div>
+        </div>
+        <div class="hero-bottomline"><span>THE NIGHT OF DIGITAL LEGENDS</span><span class="scroll-hint"><i></i> ЛИСТАЙ ВНИЗ</span><span>ELAY® AWARDS</span></div>
+      </section>
+
+      <section class="numbers-strip" aria-label="Премия в цифрах">
+        <div class="number-item"><strong data-count="16">16</strong><span>НОМИНАЦИЙ</span></div>
+        <div class="number-item"><strong data-count="2026">2026</strong><span>ГОД ПРЕМИИ</span></div>
+        <div class="number-item"><strong>01</strong><span>БОЛЬШАЯ ЦЕРЕМОНИЯ</span></div>
+        <p>ЭТО БЫЛ ИХ ГОД.<br><b>ЭТО ИХ МОМЕНТ.</b></p>
+      </section>
+
+      <section class="royals-section section-wrap" id="royals">
+        <div class="section-overline"><span>01 / THE ROYALS</span><span>ГЛАВНЫЕ ТИТУЛЫ ELAY 2026</span></div>
+        <div class="section-title-row">
+          <div><p class="section-kicker">THE CROWN MOMENT</p><h2>SEASON <em>KING</em><br><span class="plus-sign">+</span> SEASON <em>QUEEN</em></h2></div>
+          <p class="section-lead">Два главных титула церемонии.<br>Король и королева ELAY 2026.</p>
+        </div>
+        <div class="royals-grid" id="royals-grid"></div>
+        <p class="vote-disclaimer">* Проценты голосов - настоящие, официальная статистика премии.</p>
+      </section>
+
+      <section class="featured-section section-wrap" id="featured">
+        <div class="section-overline"><span>02 / FEATURED CATEGORIES</span><span>ИЗБРАННЫЕ НОМИНАЦИИ</span></div>
+        <div class="section-title-row featured-title-row">
+          <div><p class="section-kicker">THE SPOTLIGHT</p><h2>ЕЩЁ БОЛЬШЕ<br><em>ЛЕГЕНД.</em></h2></div>
+          <p class="section-lead">Три номинации, которые<br>заслуживают отдельного внимания.</p>
+        </div>
+        <div class="featured-grid" id="featured-grid"></div>
+        <div class="more-heading" id="more">
+          <div><p class="section-kicker">03 / ALL THE WINNERS</p><h3>БОЛЬШЕ <em>НОМИНАЦИЙ</em></h3></div>
+          <div class="carousel-controls">
+            <button type="button" class="carousel-arrow" id="carousel-prev" aria-label="Предыдущие номинации">←</button>
+            <span class="carousel-count"><b id="carousel-current">01</b> / <span id="carousel-total">11</span></span>
+            <button type="button" class="carousel-arrow" id="carousel-next" aria-label="Следующие номинации">→</button>
+          </div>
+        </div>
+        <div class="carousel-window">
+          <div class="carousel-track" id="more-track" tabindex="0" aria-label="Карусель остальных номинаций"></div>
+        </div>
+        <div class="carousel-foot"><span>ЛИСТАЙ, ЧТОБЫ УВИДЕТЬ ВСЕ НОМИНАЦИИ</span><span>DRAG / SWIPE <i>↔</i></span></div>
+        <p class="vote-disclaimer">* Проценты голосов в карточках - настоящие.</p>
+      </section>
+
+      <section class="sponsors-section section-wrap" id="sponsors">
+        <div class="section-overline"><span>04 / PARTNERS</span><span>ELAY 2026 · СПОНСОРЫ</span></div>
+        <div class="sponsor-heading"><div><p class="section-kicker">POWERED BY</p><h2>НАШИ <em>ПАРТНЁРЫ.</em></h2></div><p>Бренды и команды, которые<br>помогают создавать событие.</p></div>
+        <div class="sponsors-grid">
+          <div class="sponsor-slot"><span class="sponsor-plus">☁</span><b>losecurve</b><small>МЯГКИЕ ЛИНИИ И СВОБОДНЫЙ РИТМ</small></div>
+          <div class="sponsor-slot"><span class="sponsor-plus">☀</span><b>AwooГрад</b><small>ГОРОД СВЕТА И СВОЕГО ВАЙБА</small></div>
+          <div class="sponsor-slot"><span class="sponsor-plus">❤</span><b>ProSkream</b><small>ЭНЕРГИЯ, ДРАЙВ И ЧИСТЫЙ ЗВУК</small></div>
+          <div class="sponsor-slot"><span class="sponsor-plus">❆</span><b>Sunshine</b><small>ХОЛОДНЫЙ БЛЕСК И ТЁПЛЫЙ СВЕТ</small></div>
+        </div>
+      </section>
+
+      <section class="faq-section section-wrap" id="faq">
+        <div class="section-overline"><span>05 / QUESTIONS & ANSWERS</span><span>ИНФОРМАЦИЯ О ПРОЕКТЕ</span></div>
+        <div class="faq-layout">
+          <div class="faq-heading"><p class="section-kicker">NEED TO KNOW?</p><h2>ВОПРОСЫ<br><em>И ОТВЕТЫ.</em></h2><p>Коротко о сайте, итогах и том, как обновлять материалы.</p></div>
+          <div class="faq-list">
+            <details class="faq-item" open><summary><span>Что такое ELAY?</span><i>＋</i></summary><p>ELAY - неофициальная фан-страница-архив, посвящённая итогам премии и её номинациям. Сайт не связан с организаторами оригинального мероприятия.</p></details>
+            <details class="faq-item"><summary><span>Можно ли проголосовать на сайте?</span><i>＋</i></summary><p>Нет. Это архив с победителями: голосования, регистрации и отправки пользовательских данных здесь нет.</p></details>
+            <details class="faq-item"><summary><span>Насколько точны проценты голосов?</span><i>＋</i></summary><p>Сейчас проценты - демонстрационные значения для оформления шкал. Они не являются официальными результатами. Подтверждённые значения можно заменить в массиве winners в файле script.js.</p></details>
+            <details class="faq-item"><summary><span>Как добавить фотографии победителей?</span><i>＋</i></summary><p>Положите изображения в папку images/winners и укажите относительный путь в поле image нужного участника в script.js. Если поле пустое, останется фотозаглушка.</p></details>
+            <details class="faq-item"><summary><span>Как добавить логотипы спонсоров?</span><i>＋</i></summary><p>Добавьте файл логотипа в папку images/sponsors, затем замените блок-заглушку в index.html на тег img с путём к этому файлу.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section">
+        <div class="closing-orbit orbit-left"></div><div class="closing-orbit orbit-right"></div>
+        <p>ENTERTAINMENT LEGENDS AWARDS OF THE YEAR</p>
+        <strong>ELAY<span>26</span></strong>
+        <small>THE NIGHT BELONGS TO LEGENDS</small>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="footer-brand" href="#top">ELAY<span>®</span> 2026</a>
+      <p>Официальная страница с результатами. Связана с организаторами премии или LOSECURVE.</p>
+      <div class="footer-links"><a href="https://t.me/slay_awards" target="_blank" rel="noopener noreferrer">TELEGRAM ↗</a><a href="" target="_blank" rel="noopener noreferrer">ИСТОЧНИК РЕЗУЛЬТАТОВ ↗</a></div>
+      <span class="copyright">ELAY ARCHIVE · 2026</span>
+    </footer>
+  </div>
+</body>
+</html>
